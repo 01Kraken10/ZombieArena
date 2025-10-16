@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5124308b2df46b241bb0f1cae0d3c945, type: 3}
+  m_Name: ExplodeZombie
+  m_EditorClassIdentifier: 
+  PoolID: ExplodeZombie
+  PoolObject: {fileID: 2250336634238783541, guid: 41b71e5d880f58946b0fd20a1c61cfa2, type: 3}
+  PoolScale: 100
